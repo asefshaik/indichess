@@ -4,7 +4,7 @@ IndiChess is a modern, microservices-based chess application featuring a futuris
 
 ## 🏗 Architecture
 
-The system follows a microservices architecture managed by Netflix Eureka for service discovery and Spring Cloud Gateway for API routing.
+The system follows a microservices architecture managed by Eureka for service discovery and Spring Cloud Gateway for API routing.
 
 ```mermaid
 graph TD
