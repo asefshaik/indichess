@@ -1,0 +1,8 @@
+/* Resetting App.css - Logic moved to index.css and component styles */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Ensure no glassmorphism remnants remain globally */

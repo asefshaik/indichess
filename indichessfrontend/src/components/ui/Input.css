@@ -1,0 +1,60 @@
+.ui-input-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.ui-label {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.ui-input-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+}
+
+.ui-input-container:focus-within {
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 0 2px rgba(0, 240, 255, 0.1);
+}
+
+.ui-input-container.error {
+    border-color: #ff4d4d;
+}
+
+.ui-input-icon {
+    position: absolute;
+    left: 1rem;
+    color: var(--text-tertiary);
+    pointer-events: none;
+}
+
+.ui-input {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    padding-left: 3rem;
+    /* Space for icon */
+    background: transparent;
+    border: none;
+    color: var(--text-primary);
+    font-size: 1rem;
+    font-family: var(--font-main);
+    outline: none;
+}
+
+.ui-input::placeholder {
+    color: var(--text-tertiary);
+}
+
+.ui-error-msg {
+    font-size: 0.75rem;
+    color: #ff4d4d;
+}
